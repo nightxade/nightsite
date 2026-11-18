@@ -15,6 +15,120 @@ export interface ReadingEntry {
 
 export const readingEntries: ReadingEntry[] = [
   {
+    "title": "Stabilizing Reinforcement Learning with LLMs: Formulation and Practices",
+    "url": "https://arxiv.org/abs/2512.01374",
+    "category": "paper",
+    "dateRead": "2026-11-18",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Dense in Depth: Rethinking Security When Vulns Are Everywhere",
+    "url": "https://medium.com/@TalBeerySec/dense-in-depth-rethinking-security-when-vulns-are-everywhere-229dbd3e8477",
+    "category": "article",
+    "dateRead": "2026-11-15",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Verified Compute Allocation Disclosures as a Foundational Governance Tool",
+    "url": "https://blog.aifutures.org/p/verified-compute-allocation-disclosures",
+    "category": "article",
+    "dateRead": "2026-11-15",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "How we detect frontier model misalignment",
+    "url": "https://alignment.openai.com/how-we-detect-frontier-model-misalignment/",
+    "category": "article",
+    "dateRead": "2026-11-15",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "What affects chain-of-thought monitorability across the model lifecycle?",
+    "url": "https://alignment.openai.com/cot-monitorability-model-lifecycle/",
+    "category": "article",
+    "dateRead": "2026-11-15",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "A Practical Guide to Quantitative Finance Interviews — Chapter 2",
+    "category": "book",
+    "bookTitle": "A Practical Guide to Quantitative Finance Interviews",
+    "chapter": "Chapter 2",
+    "dateRead": "2026-11-13",
+    "year": 2026,
+    "month": 10
+  },
+  {
+    "title": "Dive into Design Patterns — Chapter 8",
+    "category": "book",
+    "bookTitle": "Dive into Design Patterns",
+    "chapter": "Chapter 8",
+    "dateRead": "2026-11-13",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+    "url": "https://arxiv.org/abs/2505.24298",
+    "category": "paper",
+    "dateRead": "2026-11-11",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Control Room",
+    "url": "https://openai.com/index/control-room/",
+    "category": "article",
+    "dateRead": "2026-11-11",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "To Critic or Not to Critic: GRPO vs PPO",
+    "url": "https://labs.scale.com/blog/to-critic-or-not-to-critic-grpo-vs-ppo",
+    "category": "article",
+    "dateRead": "2026-11-11",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Magistral",
+    "url": "https://arxiv.org/abs/2506.10910",
+    "category": "paper",
+    "dateRead": "2026-11-09",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "The components of agent memory",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory",
+    "category": "article",
+    "dateRead": "2026-11-07",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+    "url": "https://arxiv.org/abs/2409.19256",
+    "category": "paper",
+    "dateRead": "2026-11-06",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "A thousand fewer paths to root",
+    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+    "category": "article",
+    "dateRead": "2026-11-05",
+    "year": 2026,
+    "month": 11
+  },
+  {
     "title": "Distributed Systems — Chapter 7",
     "category": "book",
     "bookTitle": "Distributed Systems",
