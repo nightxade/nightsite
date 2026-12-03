@@ -15,6 +15,134 @@ export interface ReadingEntry {
 
 export const readingEntries: ReadingEntry[] = [
   {
+    "title": "Engineering a Compiler, 2nd Edition — Chapter 2",
+    "category": "book",
+    "bookTitle": "Engineering a Compiler, 2nd Edition",
+    "chapter": "Chapter 2",
+    "dateRead": "2026-12-03",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "The Hitchhiker's Guide to Logical Verification — Chapter 2",
+    "category": "book",
+    "bookTitle": "The Hitchhiker's Guide to Logical Verification",
+    "chapter": "Chapter 2",
+    "dateRead": "2026-12-02",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "The Hitchhiker's Guide to Logical Verification — Chapter 1",
+    "category": "book",
+    "bookTitle": "The Hitchhiker's Guide to Logical Verification",
+    "chapter": "Chapter 1",
+    "dateRead": "2026-12-01",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Using Formal Methods at Work",
+    "url": "https://www.hillelwayne.com/post/using-formal-methods/",
+    "category": "article",
+    "dateRead": "2026-12-01",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Why Don't People Use Formal Methods?",
+    "url": "https://www.hillelwayne.com/post/why-dont-people-use-formal-methods/",
+    "category": "article",
+    "dateRead": "2026-12-01",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Engineering a Compiler, 2nd Edition — Chapter 1",
+    "category": "book",
+    "bookTitle": "Engineering a Compiler, 2nd Edition",
+    "chapter": "Chapter 1",
+    "dateRead": "2026-12-01",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Digital Design, with an Introduction to the Verilog HDL, VHDL, and SystemVerilog, 6th Edition — Chapter 2",
+    "category": "book",
+    "bookTitle": "Digital Design, with an Introduction to the Verilog HDL, VHDL, and SystemVerilog, 6th Edition",
+    "chapter": "Chapter 2",
+    "dateRead": "2026-11-29",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Gemini 4 safety reports don’t demonstrate low loss-of-control risk",
+    "url": "https://blog.redwoodresearch.org/p/gemini-4-safety-reports-dont-demonstrate",
+    "category": "article",
+    "dateRead": "2026-11-29",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Distributed Systems — Chapter 8",
+    "category": "book",
+    "bookTitle": "Distributed Systems",
+    "chapter": "Chapter 8",
+    "dateRead": "2026-11-29",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Scaling Swarms to Thousands of Agents",
+    "url": "https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms",
+    "category": "article",
+    "dateRead": "2026-11-26",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Measuring and mitigating agent sandbox escape with Siren",
+    "url": "https://safeguards.anthropic.com/2026/siren/",
+    "category": "article",
+    "dateRead": "2026-11-26",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Digital Design, with an Introduction to the Verilog HDL, VHDL, and SystemVerilog, 6th Edition — Chapter 1",
+    "category": "book",
+    "bookTitle": "Digital Design, with an Introduction to the Verilog HDL, VHDL, and SystemVerilog, 6th Edition",
+    "chapter": "Chapter 1",
+    "dateRead": "2026-11-24",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Your Efficient RL Framework Secretly Brings You Off-Policy RL Training",
+    "url": "https://fengyao.notion.site/off-policy-rl",
+    "category": "article",
+    "dateRead": "2026-11-23",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "Towards Deterministic Inference in SGLang and Reproducible RL Training",
+    "url": "https://www.lmsys.org/blog/2025-09-22-sglang-deterministic/",
+    "category": "article",
+    "dateRead": "2026-11-20",
+    "year": 2026,
+    "month": 11
+  },
+  {
+    "title": "A Practical Guide to Quantitative Finance Interviews — Chapter 3",
+    "category": "book",
+    "bookTitle": "A Practical Guide to Quantitative Finance Interviews",
+    "chapter": "Chapter 3",
+    "dateRead": "2026-11-20",
+    "year": 2026,
+    "month": 11
+  },
+  {
     "title": "Stabilizing Reinforcement Learning with LLMs: Formulation and Practices",
     "url": "https://arxiv.org/abs/2512.01374",
     "category": "paper",
@@ -61,7 +189,7 @@ export const readingEntries: ReadingEntry[] = [
     "chapter": "Chapter 2",
     "dateRead": "2026-11-13",
     "year": 2026,
-    "month": 10
+    "month": 11
   },
   {
     "title": "Dive into Design Patterns — Chapter 8",
