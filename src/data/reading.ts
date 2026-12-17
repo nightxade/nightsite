@@ -15,6 +15,151 @@ export interface ReadingEntry {
 
 export const readingEntries: ReadingEntry[] = [
   {
+    "title": "Anthropic Economic Index report: Undercurrents",
+    "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+    "category": "article",
+    "dateRead": "2026-12-17",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Active concealment of information",
+    "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+    "category": "article",
+    "dateRead": "2026-12-16",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": " Formal Verification in the Age of LLMs: Trust, Scale, and Kraken",
+    "url": "https://bughunters.google.com/blog/formal-verification-in-the-age-of-llms",
+    "category": "article",
+    "dateRead": "2026-12-16",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "category": "article",
+    "dateRead": "2026-12-16",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+    "url": "https://arxiv.org/abs/2502.05171",
+    "category": "paper",
+    "dateRead": "2026-12-15",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Engineering a Compiler, 2nd Edition — Chapter 3",
+    "category": "book",
+    "bookTitle": "Engineering a Compiler, 2nd Edition",
+    "chapter": "Chapter 3",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "The political economy of multi-agent governance",
+    "url": "https://www.anthropic.com/research/multi-agent-governance",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Why simple theorems are enough for real software",
+    "url": "https://theorem.dev/blog/simple-theorems-are-enough/",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Understanding the acceleration in AI capabilities",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Analyzing SB 27: Keeping Human Control of AI Act",
+    "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+    "category": "article",
+    "dateRead": "2026-12-13",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Preventing AI research sabotage will be very hard",
+    "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
+    "category": "article",
+    "dateRead": "2026-12-12",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Hardening system-call dispatch",
+    "url": "https://lwn.net/Articles/1110591/",
+    "category": "article",
+    "dateRead": "2026-12-10",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "category": "article",
+    "dateRead": "2026-12-06",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment/",
+    "category": "article",
+    "dateRead": "2026-12-05",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "We Must Pace the Frontier, Part 2",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "category": "article",
+    "dateRead": "2026-12-05",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Interpretability team priorities update",
+    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+    "category": "article",
+    "dateRead": "2026-12-04",
+    "year": 2026,
+    "month": 12
+  },
+  {
     "title": "Engineering a Compiler, 2nd Edition — Chapter 2",
     "category": "book",
     "bookTitle": "Engineering a Compiler, 2nd Edition",
