@@ -15,6 +15,30 @@ export interface ReadingEntry {
 
 export const readingEntries: ReadingEntry[] = [
   {
+    "title": "Beyond Zero: Enterprise Security for the AI Era",
+    "url": "https://arxiv.org/abs/2605.22985",
+    "category": "paper",
+    "dateRead": "2026-12-18",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "BeyondCorp: A New Approach to Enterprise Security",
+    "url": "https://files.usenix.org/s3fs-public/cdn/login_dec14_02_ward.pdf",
+    "category": "article",
+    "dateRead": "2026-12-18",
+    "year": 2026,
+    "month": 12
+  },
+  {
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "category": "article",
+    "dateRead": "2026-12-17",
+    "year": 2026,
+    "month": 12
+  },
+  {
     "title": "Anthropic Economic Index report: Undercurrents",
     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
     "category": "article",
