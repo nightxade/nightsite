@@ -21,8 +21,6 @@ import Layout from '@/layouts/layout.astro'
     <div class="flex flex-col items-center gap-1 text-center">
       <h1 class="text-5xl font-semibold">Matthew Cai</h1>
       <div class="text-muted-foreground flex flex-wrap justify-center items-center gap-x-3 gap-y-1 text-sm">
-        
-        <span class="hidden sm:inline">&middot;</span>
         <Link href="mailto:matthew.cai.official@gmail.com" class="text-muted-foreground hover:text-foreground" underline>matthew.cai.official@gmail.com</Link>
         <span class="hidden sm:inline">&middot;</span>
         <Link href="https://nightxade.dev" external class="text-muted-foreground hover:text-foreground" underline>nightxade.dev</Link>
@@ -60,9 +58,14 @@ import Layout from '@/layouts/layout.astro'
 
       <div class="flex flex-col gap-1">
         <div class="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
-          <p class="text-sm"><span class="font-semibold">Tesla</span> <span class="text-muted-foreground">| <span class="italic">(Incoming) Product Security Engineering Intern, Vehicle Software</span></span></p>
+          <p class="text-sm"><span class="font-semibold">Tesla</span> <span class="text-muted-foreground">| <span class="italic">Product Security Engineering Intern, Vehicle Software</span></span></p>
           <span class="text-muted-foreground shrink-0 text-sm">August 2026 – December 2026</span>
         </div>
+        <ul class="text-muted-foreground ml-4 flex list-none flex-col gap-0.5 text-sm">
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Developed an <span class="font-semibold">agentic</span> release differential analysis system that detected several critical security issues before fleet rollouts</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Sandboxed car connectivity and media parsing pipelines with kafel/seccomp, AppArmor, and dbus-daemon</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Secured CAN bus and key authorization via signed channels, preventing CAN injection and pre-auth privilege escalation</span></li>
+        </ul>
       </div>
 
       <div class="flex flex-col gap-1">
@@ -71,9 +74,9 @@ import Layout from '@/layouts/layout.astro'
           <span class="text-muted-foreground shrink-0 text-sm">June 2026 – August 2026</span>
         </div>
         <ul class="text-muted-foreground ml-4 flex list-none flex-col gap-0.5 text-sm">
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Built an <span class="font-semibold">agentic</span> system to triage and reproduce vulnerabilities in iOS, AOSP, and third party Android OEM software from user crashes</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Built an <span class="font-semibold">agentic</span> system to triage and reproduce vulnerabilities in iOS, AOSP, and third-party Android OEM software from user crashes</span></li>
           <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Designed a pipelined architecture to increase system throughput while maintaining transactional safety for concurrent agents</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Identified several critical <span class="font-semibold">AOSP 0-days</span> that prompted threat intel investigations into potential active mercenary exploitation</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Uncovered several critical <span class="font-semibold">AOSP 0-days</span>, supporting threat intelligence investigations into active mercenary exploitation</span></li>
         </ul>
       </div>
 
@@ -83,10 +86,9 @@ import Layout from '@/layouts/layout.astro'
           <span class="text-muted-foreground shrink-0 text-sm">May 2025 – August 2025</span>
         </div>
         <ul class="text-muted-foreground ml-4 flex list-none flex-col gap-0.5 text-sm">
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Redesigned concurrency and pipelining for validation of network access control list (ACL) generation, reducing runtime by <span class="font-semibold">99%</span></span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Devised a scalable, custom lexer to automate generating <span class="font-semibold">6,000+</span> lines of AST grammars from Apache Thrift interfaces</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Replaced quadratic-complexity IP prefix matching with radix trees in TACACS+ validator, cutting runtime from <span class="font-semibold">2.5 min to 1 sec</span></span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Developed CLI to enhance and debug ACL generation library capirca by leveraging real-time OLAP databases and entity graphs</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Redesigned concurrency and pipelining for validation of network ACL generation, reducing runtime from <span class="font-semibold">20 min to 20 sec</span></span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Devised a custom lexer to automate generating <span class="font-semibold">6,000+</span> lines of AST grammars from Thrift interfaces, eliminating manual maintenance</span></li>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Replaced quadratic-complexity IP prefix matching with radix trees in the TACACS+ validator, cutting runtime from <span class="font-semibold">2.5 min to 1 sec</span></span></li>
         </ul>
       </div>
 
@@ -97,9 +99,7 @@ import Layout from '@/layouts/layout.astro'
         </div>
         <ul class="text-muted-foreground ml-4 flex list-none flex-col gap-0.5 text-sm">
           <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Assessed the performance of Ghidra BSim, an open-source binary differential analysis tool, across diverse architectures and OSS</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Integrated Ghidra's Python API into a headless CLI with parallelized BSim database queries and statistical results for engineers</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Reverse engineered firmware vulnerabilities and exploited side channels in an embedded ARM device for a CTF, tied for <span class="font-semibold">1st place</span></span></li>
-        </ul>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Integrated Ghidra's Python API into a headless CLI with parallelized BSim database queries and statistical results for engineers</span></li>        </ul>
       </div>
     </section>
 
@@ -125,9 +125,7 @@ import Layout from '@/layouts/layout.astro'
         </div>
         <ul class="text-muted-foreground ml-4 flex list-none flex-col gap-0.5 text-sm">
           <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Engineered sandboxed LLM-agent MCP for automated PoC generation across <span class="font-semibold">1,500 vulnerabilities</span> in <span class="font-semibold">200 OSS</span> projects</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Discovered <span class="font-semibold">15 0-days</span> during benchmarking, leading to CVE-2025-7797, CVE-2025-7464, and CVE-2025-7462</span></li>
-          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Architected framework to evaluate LLM agents on generating ROP chains for real-world binaries like GNU Coreutils</span></li>
-        </ul>
+          <li class="flex gap-2"><span class="shrink-0">&middot;</span><span>Discovered <span class="font-semibold">15 0-days</span> during benchmarking, leading to CVE-2025-7797, CVE-2025-7464, and CVE-2025-7462</span></li>        </ul>
       </div>
 
       <div class="flex flex-col gap-1">
@@ -207,8 +205,8 @@ import Layout from '@/layouts/layout.astro'
     <section class="flex flex-col gap-3">
       <h2 class="border-b-2 border-foreground/25 pb-1 text-lg font-semibold">Skills</h2>
       <div class="flex flex-col gap-1.5 text-sm">
-        <p><span class="font-medium">Languages:</span> <span class="text-muted-foreground">C/C++, Python, SageMath, Go, Rust, OCaml, Lisp, Java, SQL, x86, ARM, RISC-V, Chisel, Bash, LaTeX</span></p>
-        <p><span class="font-medium">Tools:</span> <span class="text-muted-foreground">Linux, Git/Mercurial, Docker, Make, GDB/pwndbg, Wireshark, Ghidra/Binary Ninja/IDA, VirtualBox</span></p>
+        <p><span class="font-medium">Languages:</span> <span class="text-muted-foreground">C/C++, Python, SageMath, Go, Rust, OCaml, Lisp, Java, SQL, x86, ARM, RISC-V, Bash, LaTeX</span></p>
+        <p><span class="font-medium">Tools:</span> <span class="text-muted-foreground">Linux, Git/Mercurial, Docker, Make, GDB/pwndbg, Wireshark, Ghidra/Binary Ninja/IDA</span></p>
         <p><span class="font-medium">Research Interests:</span> <span class="text-muted-foreground">security, microarchitecture, performance, databases, distributed systems, AI safety, ML systems</span></p>
       </div>
     </section>
